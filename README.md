@@ -108,7 +108,7 @@ Os códigos QR associados aos livros permitem sua identificação durante as ope
 - Exclusão de registros, respeitando seus vínculos;
 - Validação dos campos obrigatórios.
 
-### 📋 Gestão de empréstimos
+### 📋 Gestão de emprestimos
 
 - Visualização dos empréstimos registrados;
 - Identificação do aluno e do livro vinculados;
